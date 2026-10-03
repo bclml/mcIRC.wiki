@@ -1,1 +1,22 @@
-Welcome to the mcIRC wiki!
+# mcIRC
+
+An **mIRC-style chat client for [MeshCore](https://meshcore.co.uk/) LoRa mesh nodes** on Windows. Channels and direct messages in the classic treebar / switchbar / nick-list layout, a map, full control of your node's settings, per-window log files, and **addons** for everything else.
+
+![mcIRC](https://raw.githubusercontent.com/bclml/mcIRC/master/docs/images/chat.png)
+
+## Start here
+- **[Getting Started](Getting-Started)** - install, try the demo, connect your radio
+- **[Connecting Your Radio](Connecting-Your-Radio)** - USB, Bluetooth, WiFi
+- **[Chatting](Chatting)** - channels, windows, logs
+- **[Direct Messages and Repeaters](Direct-Messages-and-Repeaters)** - private windows, logging in to repeaters
+- **[Slash Commands](Slash-Commands)** - every `/` command
+- **[Themes, Sounds and Mentions](Themes-Sounds-and-Mentions)**
+- **[Map and Node Memory](Map-and-Node-Memory)**
+- **[Addons](Addons)** and **[Writing an Addon](Writing-an-Addon)** (including for AI assistants)
+- **[Updating](Updating)**
+- **[Troubleshooting](Troubleshooting)** and **[FAQ](FAQ)**
+
+## Links
+- Code and releases: https://github.com/bclml/mcIRC
+- Report a bug / suggest an idea / submit an addon: https://github.com/bclml/mcIRC/issues/new/choose
+- Contributing: https://github.com/bclml/mcIRC/blob/master/CONTRIBUTING.md
