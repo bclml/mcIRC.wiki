@@ -3,17 +3,17 @@
 ## What you need
 - Windows 10 or 11 and Python 3 (Linux and macOS: see below)
 - A LoRa node running **MeshCore Companion firmware** (USB, Bluetooth or WiFi/TCP). Repeater and Room-server firmware cannot chat - flash the Companion build.
-- `pip install meshcore-cli pyserial` (optional: `pip install tkintermapview` for the street map)
+- The packages in `requirements.txt` (meshcore-cli, pyserial, tkintermapview, pillow): `pip install -r requirements.txt`, or with [uv](https://docs.astral.sh/uv/): `uv sync` then `uv run mcIRC.py`
 
 ## Install
 1. Download the latest release from https://github.com/bclml/mcIRC/releases (or clone the repo) into its own folder.
-2. `pip install meshcore-cli pyserial tkintermapview`
+2. `pip install -r requirements.txt`  (with uv instead: `uv run mcIRC.py` installs what it needs and starts the app)
 3. Double-click **`Run_GUI.bat`**.
 
 ## Linux and macOS (experimental, edition 0.1.0)
 The same code runs there but has had far less testing, so please report problems (**Help > Report a bug**).
 1. Python 3 with Tk: Debian/Ubuntu `sudo apt install python3-tk`, Fedora `sudo dnf install python3-tkinter`, macOS `brew install python-tk` (or the python.org installer).
-2. `pip install meshcore-cli pyserial tkintermapview pillow`
+2. `pip install -r requirements.txt`  (or `uv run mcIRC.py`)
 3. **Linux USB:** `sudo usermod -aG dialout $USER` (some distros: `uucp`), then log out and in. Ports look like `/dev/ttyUSB0` / `/dev/ttyACM0`. **macOS USB:** `/dev/cu.usbserial-...`.
 4. Start with `./Run_GUI.sh` (Linux), double-click `Run_GUI.command` (macOS; first time `chmod +x Run_GUI.sh Run_GUI.command`), or `python3 mcIRC.py`.
 
