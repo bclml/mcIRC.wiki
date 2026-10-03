@@ -6,6 +6,9 @@ Another program has the COM port - close other MeshCore apps, the console bot (`
 **"No response from meshcore node"**
 The node is busy or the wrong firmware is on it. It must be **Companion** firmware (not Repeater/Room server). mcIRC retries automatically.
 
+**RADIO NOT RESPONDING (red warning in the status bar)**
+Three commands in a row got no answer. The USB connection exists but the board has stopped talking (a firmware or USB hang). Press the board's reset button or replug it. While it is silent, messages you type are marked **NOT SENT**, and BC traffic bot alerts are kept for up to 30 minutes and sent when it answers. Optional: **Options > Connect > Restart a silent radio automatically** (off by default; pulses the USB reset line after about 5 minutes; only CP210x / CH340 / FTDI boards such as the Heltec V3; at most twice per session), or **Tools > Reset radio via USB...** once on request. Native-USB boards (ESP32-S3, nRF52, RP2040) are never reset this way - use their reset button.
+
 **A sender shows as a hex code like `@3ddcdf84`**
 mcIRC only knows the key until it learns the name. It looks in its node memory and asks your radio; it renames the window by itself when found.
 
