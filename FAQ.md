@@ -16,4 +16,6 @@
 
 **How do I get my addon in the catalog?** [Writing an Addon](Writing-an-Addon).
 
+**Do I have to donate?** No. mcIRC is free, every feature works the same either way, and nothing ever nags you. The optional [Support button](Support-mcIRC) is only there if you want to help.
+
 **Where do I suggest things?** Help > Suggest an idea..., or an Idea issue on GitHub.

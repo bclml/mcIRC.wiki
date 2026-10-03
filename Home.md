@@ -14,6 +14,7 @@ An **mIRC-style chat client for [MeshCore](https://meshcore.co.uk/) LoRa mesh no
 - **[Map and Node Memory](Map-and-Node-Memory)**
 - **[Addons](Addons)** and **[Writing an Addon](Writing-an-Addon)** (including for AI assistants)
 - **[Updating](Updating)**
+- **[Support mcIRC](Support-mcIRC)** (optional)
 - **[Troubleshooting](Troubleshooting)** and **[FAQ](FAQ)**
 
 ## Links

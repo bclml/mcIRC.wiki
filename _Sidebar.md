@@ -9,6 +9,7 @@
 - [Themes, Sounds and Mentions](Themes-Sounds-and-Mentions)
 - [Map and Node Memory](Map-and-Node-Memory)
 - [Updating](Updating)
+- [Support mcIRC](Support-mcIRC)
 
 **Addons**
 - [Addons](Addons)
