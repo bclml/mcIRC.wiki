@@ -24,7 +24,13 @@ Your Windows sound scheme may be "No Sounds" - update to 1.1.4+ (beeps instead).
 **The map is a plain plot**
 `pip install tkintermapview` for the street map.
 
+**Linux: "permission denied" on the serial port**
+Add yourself to the serial group: `sudo usermod -aG dialout $USER` (some distros `uucp`), then log out and back in.
+
+**Linux/macOS: "mcIRC needs Tk"**
+Install Tk for Python (see [Getting Started](Getting-Started)).
+
 **Send a bug report with a troubleshooting log**
-**Help > Report a bug...** (or `/bug`). Describe what went wrong and which board you use; the window shows exactly what will be attached, then opens a pre-filled GitHub issue (you need a free GitHub account; the complete report is copied to your clipboard to paste over the trimmed part, or use *Save as file...*). The log is also in the `diagnostics` folder (**Help > Open troubleshooting logs folder**); the last 5 runs are kept. It records versions, USB serial ports, connection steps, which meshcli commands worked or failed, your node's firmware and radio settings, and errors. It **never** contains message text (public or private), passwords, your position, whole public keys or full Bluetooth/IP addresses.
+**Help > Report a bug...** (or `/bug`). Describe what went wrong and which board you use; the window shows exactly what will be attached, then opens a pre-filled GitHub issue (you need a free GitHub account; the complete report is copied to your clipboard to paste over the trimmed part, or use *Save as file...*). You can tick **Attach a screenshot** (needs `pip install pillow`): it photographs mcIRC's own windows, blacks out chat text, names and the button bar by default, and a help window then walks you through pasting the log and the picture into GitHub. The log is also in the `diagnostics` folder (**Help > Open troubleshooting logs folder**); the last 5 runs are kept. It records versions, USB serial ports, connection steps, which meshcli commands worked or failed, your node's firmware and radio settings, and errors. It **never** contains message text (public or private), passwords, your position, whole public keys or full Bluetooth/IP addresses.
 
 **Still stuck?** Open a [Bug report](https://github.com/bclml/mcIRC/issues/new?template=bug_report.yml) with your version (Help > About) and the relevant Status window lines - remove anything private first.
