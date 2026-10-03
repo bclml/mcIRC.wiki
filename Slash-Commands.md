@@ -29,6 +29,7 @@ Type `/` in the input line and the matching commands pop up **above** the input 
 | `/node` | `<meshcli command>` | Run a meshcli command on YOUR node (when a repeater window is open) |
 | `/rpt` | `<text>` | Send raw text to the repeater in this private window |
 | `/meshcli` | `<command...>` | Run any meshcli command on your node |
+| `/bug` |  | Report a bug (sends a troubleshooting log to GitHub) |
 | `/quit` |  | Exit mcIRC |
 
 ## Repeater / room-server commands (in that device's window)

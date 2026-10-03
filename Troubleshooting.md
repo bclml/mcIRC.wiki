@@ -24,4 +24,7 @@ Your Windows sound scheme may be "No Sounds" - update to 1.1.4+ (beeps instead).
 **The map is a plain plot**
 `pip install tkintermapview` for the street map.
 
+**Send a bug report with a troubleshooting log**
+**Help > Report a bug...** (or `/bug`). Describe what went wrong and which board you use; the window shows exactly what will be attached, then opens a pre-filled GitHub issue (you need a free GitHub account; the complete report is copied to your clipboard to paste over the trimmed part, or use *Save as file...*). The log is also in the `diagnostics` folder (**Help > Open troubleshooting logs folder**); the last 5 runs are kept. It records versions, USB serial ports, connection steps, which meshcli commands worked or failed, your node's firmware and radio settings, and errors. It **never** contains message text (public or private), passwords, your position, whole public keys or full Bluetooth/IP addresses.
+
 **Still stuck?** Open a [Bug report](https://github.com/bclml/mcIRC/issues/new?template=bug_report.yml) with your version (Help > About) and the relevant Status window lines - remove anything private first.
