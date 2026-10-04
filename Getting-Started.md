@@ -8,7 +8,7 @@
 ## Install
 1. Download the latest release from https://github.com/bclml/mcIRC/releases (or clone the repo) into its own folder.
 2. `pip install -r requirements.txt`  (with uv instead: `uv run mcIRC.py` installs what it needs and starts the app)
-3. Double-click **`Run_GUI.bat`**.
+3. Double-click **`mcIRC.exe`** (or `Run_GUI.bat`). Both start the same program without a console window and need Python on your PATH.
 
 ## Linux and macOS (experimental, edition 0.1.0)
 The same code runs there but has had far less testing, so please report problems (**Help > Report a bug**).
