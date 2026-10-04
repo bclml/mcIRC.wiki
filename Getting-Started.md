@@ -8,7 +8,7 @@
 ## Install
 1. Download the latest release from https://github.com/bclml/mcIRC/releases (or clone the repo) into its own folder.
 2. `pip install -r requirements.txt`  (with uv instead: `uv run mcIRC.py` installs what it needs and starts the app)
-3. Double-click **`mcIRC.exe`** (or `Run_GUI.bat`). Both start the same program without a console window and need Python on your PATH.
+3. Double-click **`Run_GUI.bat`**. It finds Python on your PC, installs the packages on the first start, and opens mcIRC without a console window; if Python is missing it says so and opens the download page. For a desktop icon with the logo use **Tools > Create desktop shortcut** (or double-click `Make_Shortcut.bat`).
 
 ## Linux and macOS (experimental, edition 0.1.0)
 The same code runs there but has had far less testing, so please report problems (**Help > Report a bug**).
