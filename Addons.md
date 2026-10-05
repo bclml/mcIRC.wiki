@@ -12,7 +12,7 @@ mcIRC itself is chat. Everything else is an **addon**. A new setup installs and 
 - **Weather bot** - answers `wx <place>` (city, postal code, ZIP, node name or lat,lon), `gwx`, `aqi`, `sun`, `moon`, `solar`, `rain`, `aurora`, `satpass` and more, in the channels you choose (default `#weather`).
 - **Fun bot** - `dice`, `roll`, `magic8`, `joke`, `dadjoke`, `hacker`, `catfact`, `wc` (World Cup), each on for the channels you choose.
 - **Bot help** - answers `bothelp` with the bot commands that work in that channel; optional daily reminder.
-- **Channel list** - answers `channel list` with the channels you keep in its list.
+- **Channel list** - answers `channel list` with the channels you keep in its list. People can add one with `channel list add #name` (checked names, at most 30; you see who added what in Status and can switch it off in its settings).
 - **Auto reply** - keyword rules: choose the words, the channels they are heard on, the reply text and the channels the reply goes to, with a per-person cooldown.
 - **Dolphins** - **fun actions** in the right-click menu on any name (**Fun**): slap with a large trout, a pod of dolphins, water balloon, anvil, penguins, a fresh battery and more - [your own list](Addons#fun-actions); `/dolphins`, `/slap`, `/fun`. Also a picture behind the channel list (on with the addon): a pod of dolphins, or your own picture - see [Themes](Themes-Sounds-and-Mentions#channel-list-picture). It replaces the retired **Slap** addon.
 - **Modern look** - flat, modern window chrome in the colours of your skin or theme.
