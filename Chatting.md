@@ -10,6 +10,7 @@
 - **Channels** (tree): mark as read, open log, clear, close...
 - **Switchbar buttons**: node info, show on map, log in / status / reboot (repeaters), mark as read, open log, close. Middle-click a button to close it.
 - **Names** in the nick list: private message, node info, copy name.
+- **Names in the chat text** (who wrote a line, or an `@[mention]`): private message, reply (`@[name]`), node info, copy name, and **Fun** - the [fun actions](Addons#fun-actions) of the Dolphins addon (slap with a large trout, a pod of dolphins, ...).
 
 A closed channel comes back automatically when someone speaks in it, or from **View > Channels list**.
 
