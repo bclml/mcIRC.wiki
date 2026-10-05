@@ -7,7 +7,16 @@ Another program has the COM port - close other MeshCore apps, the console bot (`
 The node is busy or the wrong firmware is on it. It must be **Companion** firmware (not Repeater/Room server). mcIRC retries automatically.
 
 **RADIO NOT RESPONDING (red warning in the status bar)**
-Three commands in a row got no answer. The USB connection exists but the board has stopped talking (a firmware or USB hang). Press the board's reset button or replug it. While it is silent, messages you type are marked **NOT SENT**, and BC traffic bot alerts are kept for up to 30 minutes and sent when it answers. Optional: **Options > Connect > Restart a silent radio automatically** (off by default; pulses the USB reset line after about 5 minutes; only CP210x / CH340 / FTDI boards such as the Heltec V3; at most twice per session), or **Tools > Reset radio via USB...** once on request. Native-USB boards (ESP32-S3, nRF52, RP2040) are never reset this way - use their reset button.
+Three commands in a row got no answer. **Update to 2.0 or newer first**: older versions held the button of ESP32 boards like the Heltec V3 down through the USB lines, which hibernated the node or opened its rescue console. If it still happens, press the board's reset button or replug it. While it is silent, messages you type are marked **NOT SENT**, and BC traffic bot alerts are kept for up to 30 minutes and sent when it answers. **Options > Connect > Restart a silent radio automatically** (on by default; pulses the USB reset line after about 2 minutes; only CP210x / CH340 / FTDI boards such as the Heltec V3; at most every 10 minutes and 6 times per session), or **Tools > Reset radio via USB...** once on request. Native-USB boards (ESP32-S3, nRF52, RP2040) are never reset this way - use their reset button. A node stuck in **CLI rescue mode** is rebooted out of it automatically; **Tools > CLI rescue console...** opens that console on purpose.
+
+**Only my own messages show, nothing comes in**
+Update to **2.0.2** or newer and restart mcIRC. Before that, one error (for example closing Options while it was still reading the node) could stop incoming messages, status lines and tool results until a restart, and when several messages arrived at once only the last one showed.
+
+**Wi-Fi firmware: "could not open port" / stuck at "Connecting..." while flashing**
+Boards with the chip's own USB port (Heltec V4, other ESP32-S3 boards): hold **PRG (BOOT)**, tap **RST**, let go of PRG, choose the new USB port and press Build and flash again. Tap RST after flashing if the board doesn't restart. See [MeshCore Tools](MeshCore-Tools#wi-fi-firmware).
+
+**Wi-Fi firmware: flashed, but the board is not found on the network**
+Wait a couple of minutes (joining the Wi-Fi takes a while), then check your router's client list for an `esp32s3-...` / Espressif device. It must be a 2.4 GHz network; a guest Wi-Fi is usually kept apart from your PC. A typo in the password means flashing again.
 
 **A sender shows as a hex code like `@3ddcdf84`**
 mcIRC only knows the key until it learns the name. It looks in its node memory and asks your radio; it renames the window by itself when found.

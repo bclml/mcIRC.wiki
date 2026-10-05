@@ -9,6 +9,8 @@ Between message polls mcIRC keeps a small listener connected to your node (**USB
 - Toggle repeaters / companions / room servers / sensors
 - Show nodes remembered but no longer on the radio
 - "Seen within N days" filter, show names, show your own node
-- Extra layers added by addons (for example incidents, earthquakes)
+- **Heard by**: one checkbox per node you connect (main and [More nodes](Multiple-Nodes)), with its frequency and connection - untick one to hide what only it has heard; a marker's details say which of your nodes heard it
+- **Signals my radio hears**: the routes of packets heard in the last 10 minutes, with a dot travelling along the newest
+- Extra layers added by addons (for example incidents, earthquakes, MeshCore tools' coverage)
 - Real OpenStreetMap tiles need `pip install tkintermapview`; otherwise a plain plot is shown
 - "Show on map" in a node's right-click menu centres the map on it

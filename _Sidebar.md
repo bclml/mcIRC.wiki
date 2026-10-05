@@ -3,6 +3,7 @@
 **Using mcIRC**
 - [Getting Started](Getting-Started)
 - [Connecting Your Radio](Connecting-Your-Radio)
+- [Multiple Nodes](Multiple-Nodes)
 - [Chatting](Chatting)
 - [Direct Messages and Repeaters](Direct-Messages-and-Repeaters)
 - [Slash Commands](Slash-Commands)
@@ -13,6 +14,7 @@
 
 **Addons**
 - [Addons](Addons)
+- [MeshCore Tools](MeshCore-Tools)
 - [Writing an Addon](Writing-an-Addon)
 
 **Help**

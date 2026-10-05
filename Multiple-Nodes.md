@@ -1,0 +1,29 @@
+# Multiple Nodes
+
+**Multiple nodes, multiple frequencies, one chat box** (mcIRC 2.0). Connect several radios at the same time - USB, Wi-Fi or Bluetooth - for example one node on 909 MHz and another on 910.525 MHz, and chat on all of them from one window.
+
+## Adding a node
+**Options > More nodes** lists every node, the main one first (the main node is set on the **Connect** page).
+
+- **Add...** - a short **label** (e.g. `915` or `wifi 1`; letters, digits, spaces, `.` `_` `-`) and the connection: USB port, Wi-Fi address and port (5000), or Bluetooth name.
+- **Edit...**, **On / off**, **Remove**.
+- **Radio settings...** - name, frequency, bandwidth, SF, CR and TX power of that node; a radio change restarts it.
+
+Extra nodes connect and disconnect together with the main node (**File > Connect / Disconnect**).
+
+## Windows
+- Each extra node gets its **own Status window** and **its own channel windows**, named with its label: `Status [915]`, `Public [915]`, `#weather [915]`, grouped under **Node 915** in the window tree. What you type in them goes out on that node only.
+- **Private chats stay on the top bar**, whatever node they come from. mcIRC remembers which node each person is on, and your replies go back through that node.
+- **Right-click a node in the window tree > Remove node...** disconnects it, takes it out of More nodes and closes its windows (their logs stay in the `logs` folder). Use it for a leftover group after renaming a node.
+
+## Settings and tools for any node
+**Options > Node: radio / behaviour / status** and the **[MeshCore tools](MeshCore-Tools)** have a **Node:** list at the top: choose the main node or any connected extra node, then read, write, reboot, sync its clock, manage its channels, back it up, and so on.
+
+## Bots and addons
+Bots and addons work on the **main node** by default. To use one on other nodes, double-click it in **Tools > Addons** and tick them under **Use on these nodes**.
+
+## Map: Heard by
+The map's **Heard by** box has one checkbox per node, with its frequency and connection (`main - 909 MHz, Wi-Fi`, `wifi 1 - 910.525 MHz, Wi-Fi`). Untick a node to hide what only it has heard; clicking a marker shows which of your nodes heard it. See [Map and Node Memory](Map-and-Node-Memory).
+
+## Putting a node on Wi-Fi
+MeshCore has no ready-made Wi-Fi firmware: the network name and password are built into it. **Addons > MeshCore tools: Wi-Fi firmware...** builds and flashes it for you and adds the board here - see [MeshCore Tools](MeshCore-Tools#wi-fi-firmware).
