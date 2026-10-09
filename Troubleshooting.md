@@ -15,7 +15,7 @@ The node answers mcIRC over USB or Wi-Fi but its radio isn't getting messages ou
 **Only my own messages show, nothing comes in**
 Update to **2.0.2** or newer and restart mcIRC. Before that, one error (for example closing Options while it was still reading the node) could stop incoming messages, status lines and tool results until a restart, and when several messages arrived at once only the last one showed.
 
-**BC traffic bot sent all its alerts again after a restart**
+**An alerts bot (BC traffic bot) sent all its alerts again after a restart**
 Update to **2.0.8** (BC traffic bot 1.2.3). The bot remembers what it already announced by reading its log, `emergency_agent.log`; every 5 MB that log starts a new file, and older versions only read the newest one - so a restart soon after that re-sent every active alert. Now the older files are read too.
 
 **Firmware builder: "could not open port" / stuck at "Connecting..." while flashing**

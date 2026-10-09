@@ -23,7 +23,7 @@ A closed channel comes back automatically when someone speaks in it, or from **V
 One status per node - the main one, then each node from [More nodes](Multiple-Nodes) - with its battery, e.g. `Connected (Wi-Fi 192.168.1.57) · 3.92 V`. It turns **red** when a battery is low (a node can still answer mcIRC but stop transmitting), when a node stops answering, or when your last messages weren't repeated by anyone although repeaters heard you earlier.
 
 ## Logs
-Every window is logged to its own text file in `logs/` (`#drivebc.txt`, `@Alice.txt`, ...), with session start/close lines like mIRC. After a restart the windows come back with their latest history (**Options > Display** sets how many lines).
+Every window is logged to its own text file in `logs/` (`#general.txt`, `@Alice.txt`, ...), with session start/close lines like mIRC. After a restart the windows come back with their latest history (**Options > Display** sets how many lines).
 
 ## The name list
 Beside each channel: your own node as `@name`, then your **favorites** as `+name`, then everyone else who has spoken there (A-Z). The names stay after a restart, and everyone who wrote in the chat history shown at start is listed too (2.0.10).

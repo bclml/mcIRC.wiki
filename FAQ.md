@@ -12,7 +12,7 @@
 
 **Why does a node hold only 350 contacts but the map shows more?** mcIRC keeps its own node memory; see [Map and Node Memory](Map-and-Node-Memory).
 
-**Does mcIRC transmit on its own?** No. Core mcIRC only sends what you type. Addons such as the bots, BC traffic bot or Auto reply can transmit; they are optional, off until you switch them on, and have off switches.
+**Does mcIRC transmit on its own?** No. Core mcIRC only sends what you type. Addons such as the bots, alert broadcasters or Auto reply can transmit; they are optional, off until you switch them on, and have off switches.
 
 **Is the admin password stored?** No. `/login` keeps it in memory for the session only; it is not logged or saved.
 

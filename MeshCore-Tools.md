@@ -35,7 +35,7 @@ Afterwards a Wi-Fi companion is found on your network by its hardware address (t
 ### Radio presets
 The **Preset** list beside the radio fills in MHz / BW / SF / CR:
 - **your own** first (**Save as preset...** keeps what is in the radio fields under a name; **Remove** deletes one of yours),
-- then, **by country (A-Z)**, **MeshCore's official list** - the same one the MeshCore apps show, read live (26 regions; a built-in copy is used offline) - together with **local groups** whose settings differ, named in brackets: **Canada: South BC 909 (Salish Mesh)** (909.000 / 62.5 / 7 / 5), **USA: Florida, CR8 (Florida Mesh)** and **USA: 500 kHz (MeshCore 500)** (902.250 / 500 kHz / SF11, used by some US networks).
+- then, **by country (A-Z)**, **MeshCore's official list** - the same one the MeshCore apps show, read live (26 regions; a built-in copy is used offline) - together with **local groups** whose settings differ from the official ones, with the group's name in brackets (*Country: area (Group name)*). Ask your local group which settings they use.
 
 **Your group isn't there?** Fill in its radio and press **Suggest to mcIRC...**: type the group's name and where it is used, and your browser opens a ready-filled issue on mcIRC's GitHub (label *radio-preset*). Check it, add a link to the group's page, and press Submit (needs a GitHub account) - nothing is sent from mcIRC itself. Good suggestions are added to the list in an update.
 
