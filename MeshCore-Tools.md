@@ -17,20 +17,35 @@ Most tools have a **Node:** list at the top: the main node, or any connected nod
 | **Coverage...** | Repeaters heard directly, by signal strength, also as map layers. |
 
 ## Firmware builder
-Builds MeshCore from source with PlatformIO and flashes it - for the setups MeshCore publishes no ready-made files for (Wi-Fi, or more than one connection).
+Builds MeshCore from source with PlatformIO and flashes it - for the setups MeshCore publishes no ready-made files for (Wi-Fi, or more than one connection), and for every other firmware type: repeaters, room servers, sensors, observers, bridges.
 
 1. Install **PlatformIO** once: `pip install platformio` (or the VS Code PlatformIO extension).
 2. Plug the board in by USB and open **Addons > MeshCore tools > Firmware builder...**
-3. Choose the **firmware version** (newest preselected) and the **board** (e.g. `Heltec_v3`, `heltec_v4`).
-4. Choose the **type**: **Companion** (for chatting - mcIRC, the phone apps), **Repeater**, **Room server** or **Sensor** - whatever the board has a build for.
+3. Choose the **firmware version** (newest preselected - or, at the end of the list, the community **Observer firmware**) and the **board** (e.g. `Heltec_v3`, `heltec_v4`).
+4. Choose the **type** - whatever the board has a build for: **Companion** (for chatting - mcIRC, the phone apps), **Repeater**, **Room server**, **Sensor**, **Observer** (a repeater that also sends what it hears to MQTT analyzers) and **Observer room server**, **Repeater bridge** over ESP-NOW or RS232, **Terminal chat** (chat from a serial terminal) or **KISS modem** (a LoRa modem for PC software).
 5. For a companion, tick its **connections**: **USB**, **Bluetooth** and/or **Wi-Fi** - one, two or all three. All ticked connections stay waiting; the node talks over **one at a time**, whichever connects first. A board without Wi-Fi only offers USB and Bluetooth.
 6. With Wi-Fi ticked, type your **Wi-Fi name and password** - a **2.4 GHz** network (ESP32 boards can't use 5 GHz). A guest Wi-Fi is usually kept apart from your PC, so mcIRC could not reach the board there.
-7. Choose the **USB port**, optionally the **radio** (MHz / BW / SF / CR) and a **label** for mcIRC. **Erase the board first** is recommended when it runs other firmware (its settings are reset).
+7. Choose the **USB port**, optionally the **radio** (MHz / BW / SF / CR - or pick a **Preset**, see below) and a **label** for mcIRC. **Erase the board first** is recommended when it runs other firmware (its settings are reset).
 8. **Build and flash.** The first build downloads PlatformIO's tools and takes 10-15 minutes; later builds are faster.
 
 Afterwards a Wi-Fi companion is found on your network by its hardware address (the firmware doesn't print its IP; joining the Wi-Fi can take a couple of minutes), a USB one on its new port; the radio is set if you filled it in, and **Add to More nodes** adds it. Give a Wi-Fi node a fixed address in your router (a DHCP reservation) so it keeps it. MeshCore's Wi-Fi firmware listens on **TCP port 5000** and takes one connection at a time.
 
-**Repeater, room server, sensor:** after flashing, set the name, admin password and radio over USB - open config.meshcore.dev in Chrome or Edge with the board plugged in, or use MeshCore's command line (`set name ...`, `set password ...`, `set radio ...`, `reboot`). The tool reminds you.
+**After flashing: set the node up** (ticked by default): the **name**, **admin password** (repeater types; never shown in the log), **position** and the **radio** go to the board right after the flash - over USB for repeaters, room servers, sensors, observers and bridges, through mcIRC for a companion. Left empty, they stay at the firmware's defaults; you can also set them later at config.meshcore.dev or in the node's private window (`/login`, then `/set ...`). An **observer** also needs its Wi-Fi, MQTT server and 3-letter area code: from its serial console, or `start webconfig` for a web page.
+
+### Radio presets
+The **Preset** list beside the radio fills in MHz / BW / SF / CR:
+- **your own** first (**Save as preset...** keeps what is in the radio fields under a name; **Remove** deletes one of yours),
+- **MeshCore's official list** - the same one the MeshCore apps show, read live (USA, Canada, Southern California, EU/UK, Australia, New Zealand, Netherlands, Switzerland, Brazil, Vietnam, ... - 26 regions; a built-in copy is used offline),
+- **local groups** whose settings differ: **Canada: South BC (909)** (909.000 / 62.5 / 7 / 5), Florida Mesh (USA with CR 8), and MeshCore 500 (902.250 / 500 kHz / SF11, used by some US networks).
+
+Frequency, bandwidth and SF must be the same on every node that should hear each other; the coding rate may differ.
+
+### Over the air
+- **Install the OTAFIX bootloader first** - for **nRF52 boards** (RAK4631, T1000-E, T-Echo, Xiao nRF52, ThinkNode, ...): oltaco's bootloader that MeshCore recommends for Bluetooth (OTA) updates - faster, and a failed update can simply be retried. When asked, **double-press the board's reset button** so it shows up as a drive; mcIRC copies the right file to it (one pinned release, checked before use), then flashes the firmware. Not offered for ESP32 boards (they have OTA already) or when the board on USB already has OTAFIX.
+- **Update over Wi-Fi instead of USB** - for **ESP32** repeaters, room servers, sensors, observers and bridges that already run MeshCore: mcIRC builds the firmware, then you send **`/start ota`** in the node's private window (logged in), join this PC to the node's Wi-Fi **MeshCore-OTA**, and mcIRC shows which node answered before it sends the firmware. Afterwards put the PC back on your own Wi-Fi, log in to the node, check `clock` and `ver`. Not offered for companions (they have no `start ota`).
+
+### Community firmware
+The **Observer firmware** comes from agessaman/MeshCore (observer-firmware branch), pinned to one reviewed version - like addons from other people's GitHub repos.
 
 **Boards with the chip's own USB port (Heltec V4 and other ESP32-S3 boards):** the flasher can't switch them to flash mode by itself. **Hold PRG (BOOT), tap RST, let go of PRG** - the board shows up on a new USB port; choose it and press Build and flash again. If it doesn't restart after flashing, **tap RST**. The tool tells you when.
 
