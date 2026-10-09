@@ -26,6 +26,6 @@ One status per node - the main one, then each node from [More nodes](Multiple-No
 Every window is logged to its own text file in `logs/` (`#drivebc.txt`, `@Alice.txt`, ...), with session start/close lines like mIRC. After a restart the windows come back with their latest history (**Options > Display** sets how many lines).
 
 ## The name list
-Beside each channel: your own node as `@name`, then your **favorites** as `+name`, then everyone else who has spoken there (A-Z). The names stay after a restart.
+Beside each channel: your own node as `@name`, then your **favorites** as `+name`, then everyone else who has spoken there (A-Z). The names stay after a restart, and everyone who wrote in the chat history shown at start is listed too (2.0.10).
 
 **Favorites:** right-click a name > **Add as favorite**. A favorite is also **starred on your node** (the star the phone apps show), and a star you set on the node from the phone becomes a favorite in mcIRC the next time mcIRC reads the node's contacts. Someone who isn't a contact on your node can only be a favorite in mcIRC.
