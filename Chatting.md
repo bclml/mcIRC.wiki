@@ -9,8 +9,8 @@
 ## Right-click menus
 - **Channels** (tree): mark as read, open log, clear, close, **Leave channel (remove from node)**; right-click **Channels** itself for **Join channel...**
 - **Switchbar buttons**: node info, show on map, log in / status / reboot (repeaters), mark as read, open log, close. Middle-click a button to close it.
-- **Names** in the nick list: private message, node info, copy name.
-- **Names in the chat text** (who wrote a line, or an `@[mention]`): private message, reply (`@[name]`), node info, copy name, and **Fun** - the [fun actions](Addons#fun-actions) of the Dolphins addon (slap with a large trout, a pod of dolphins, ...).
+- **Names** in the nick list: private message, **Add as favorite / Remove from favorites**, node info, copy name.
+- **Names in the chat text** (who wrote a line, or an `@[mention]`): private message, reply (`@[name]`), add as favorite, node info, copy name, and **Fun** - the [fun actions](Addons#fun-actions) of the Dolphins addon (slap with a large trout, a pod of dolphins, ...).
 
 A closed channel comes back automatically when someone speaks in it, or from **View > Channels list**.
 
@@ -24,3 +24,8 @@ One status per node - the main one, then each node from [More nodes](Multiple-No
 
 ## Logs
 Every window is logged to its own text file in `logs/` (`#drivebc.txt`, `@Alice.txt`, ...), with session start/close lines like mIRC. After a restart the windows come back with their latest history (**Options > Display** sets how many lines).
+
+## The name list
+Beside each channel: your own node as `@name`, then your **favorites** as `+name`, then everyone else who has spoken there (A-Z). The names stay after a restart.
+
+**Favorites:** right-click a name > **Add as favorite**. A favorite is also **starred on your node** (the star the phone apps show), and a star you set on the node from the phone becomes a favorite in mcIRC the next time mcIRC reads the node's contacts. Someone who isn't a contact on your node can only be a favorite in mcIRC.
