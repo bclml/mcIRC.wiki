@@ -15,7 +15,7 @@ An **mIRC-style chat client for [MeshCore](https://meshcore.co.uk/) LoRa mesh no
 - **[Slash Commands](Slash-Commands)** - every `/` command
 - **[Themes, Sounds and Mentions](Themes-Sounds-and-Mentions)**
 - **[Map and Node Memory](Map-and-Node-Memory)**
-- **[MeshCore Tools](MeshCore-Tools)** - clock, channels, backup, firmware, **Wi-Fi firmware builder**, paths, radio health
+- **[MeshCore Tools](MeshCore-Tools)** - clock, channels, backup, firmware, **firmware builder**, paths, radio health
 - **[Addons](Addons)** and **[Writing an Addon](Writing-an-Addon)** (including for AI assistants)
 - **[Updating](Updating)**
 - **[Support mcIRC](Support-mcIRC)** (optional)

@@ -26,4 +26,4 @@ Bots and addons work on the **main node** by default. To use one on other nodes,
 The map's **Heard by** box has one checkbox per node, with its frequency and connection (`main - 909 MHz, Wi-Fi`, `wifi 1 - 910.525 MHz, Wi-Fi`). Untick a node to hide what only it has heard; clicking a marker shows which of your nodes heard it. See [Map and Node Memory](Map-and-Node-Memory).
 
 ## Putting a node on Wi-Fi
-MeshCore has no ready-made Wi-Fi firmware: the network name and password are built into it. **Addons > MeshCore tools: Wi-Fi firmware...** builds and flashes it for you and adds the board here - see [MeshCore Tools](MeshCore-Tools#wi-fi-firmware).
+MeshCore has no ready-made Wi-Fi firmware: the network name and password are built into it. **Addons > MeshCore tools > Firmware builder...** builds and flashes it for you and adds the board here - see [MeshCore Tools](MeshCore-Tools#firmware-builder).

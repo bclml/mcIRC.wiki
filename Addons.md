@@ -9,7 +9,7 @@ mcIRC itself is chat. Everything else is an **addon**. A new setup installs and 
 - An addon with several menu entries gets its own submenu in the Addons menu (**Addons > MeshCore tools > Node clock...**).
 
 ## In the catalog
-- **MeshCore tools** - node clock, channels, backup & restore, firmware check / update, **Wi-Fi firmware builder**, path tools, packet monitor, radio health, coverage map. See [MeshCore Tools](MeshCore-Tools).
+- **MeshCore tools** - node clock, channels, backup & restore, firmware check / update, **firmware builder** (USB / Bluetooth / Wi-Fi companions, repeaters, room servers, sensors), path tools, packet monitor, radio health, coverage map. See [MeshCore Tools](MeshCore-Tools).
 - **Weather bot** - answers `wx <place>` (city, postal code, ZIP, node name or lat,lon), `gwx`, `aqi`, `sun`, `moon`, `solar`, `rain`, `aurora`, `satpass` and more, in the channels you choose (default `#weather`).
 - **Fun bot** - `dice`, `roll`, `magic8`, `joke`, `dadjoke`, `hacker`, `catfact`, `wc` (World Cup), each on for the channels you choose.
 - **Bot help** - answers `bothelp` with the bot commands that work in that channel; optional daily reminder.

@@ -6,7 +6,7 @@
 
 **Can I use two radios on different frequencies?** Yes - [Multiple Nodes](Multiple-Nodes).
 
-**Can my node connect over Wi-Fi?** Yes, with MeshCore's Wi-Fi firmware, which mcIRC can build and flash for you: [MeshCore Tools](MeshCore-Tools#wi-fi-firmware).
+**Can my node connect over Wi-Fi?** Yes, with MeshCore's Wi-Fi firmware, which mcIRC can build and flash for you: [MeshCore Tools](MeshCore-Tools#firmware-builder). It can even keep USB, Bluetooth and Wi-Fi all waiting on the same node.
 
 **Which devices work?** Anything running MeshCore Companion firmware. See [Connecting Your Radio](Connecting-Your-Radio).
 

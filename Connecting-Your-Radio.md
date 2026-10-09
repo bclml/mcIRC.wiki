@@ -6,7 +6,7 @@ mcIRC drives your node through `meshcore-cli`. Open **Options > Connect**:
 |---|---|
 | **USB** | Node plugged into the PC. *Scan for devices* lists the COM ports and picks the likely one. |
 | **Bluetooth** | Companion BLE firmware. *Scan* lists nearby devices. |
-| **WiFi / TCP** | Node on your network running MeshCore's **Wi-Fi companion firmware** - enter its address (port 5000). The [Wi-Fi firmware tool](MeshCore-Tools#wi-fi-firmware) builds and flashes that firmware for you. |
+| **WiFi / TCP** | Node on your network running MeshCore's **Wi-Fi companion firmware** - enter its address (port 5000). The [Firmware builder](MeshCore-Tools#firmware-builder) builds and flashes that firmware for you. |
 
 mcIRC remembers the last port you used. **File > Connect** starts, **File > Disconnect** stops; pressing Connect again while it is trying cancels the attempt.
 
