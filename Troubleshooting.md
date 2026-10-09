@@ -16,7 +16,7 @@ The node answers mcIRC over USB or Wi-Fi but its radio isn't getting messages ou
 Update to **2.0.2** or newer and restart mcIRC. Before that, one error (for example closing Options while it was still reading the node) could stop incoming messages, status lines and tool results until a restart, and when several messages arrived at once only the last one showed.
 
 **Firmware builder: "could not open port" / stuck at "Connecting..." while flashing**
-Boards with the chip's own USB port (Heltec V4, other ESP32-S3 boards): hold **PRG (BOOT)**, tap **RST**, let go of PRG, choose the new USB port and press Build and flash again. Tap RST after flashing if the board doesn't restart. See [MeshCore Tools](MeshCore-Tools#wi-fi-firmware).
+Boards with the chip's own USB port (Heltec V4, other ESP32-S3 boards): hold **PRG (BOOT)**, tap **RST**, let go of PRG, choose the new USB port and press Build and flash again. Tap RST after flashing if the board doesn't restart. See [MeshCore Tools](MeshCore-Tools#firmware-builder).
 
 **Firmware builder: flashed, but the board is not found on the network**
 Wait a couple of minutes (joining the Wi-Fi takes a while), then check your router's client list for an `esp32s3-...` / Espressif device. It must be a 2.4 GHz network; a guest Wi-Fi is usually kept apart from your PC. A typo in the password means flashing again.
