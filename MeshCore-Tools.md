@@ -46,7 +46,7 @@ Frequency, bandwidth and SF must be the same on every node that should hear each
 - **Update over Wi-Fi instead of USB** - for **ESP32** repeaters, room servers, sensors, observers and bridges that already run MeshCore: mcIRC builds the firmware, then you send **`/start ota`** in the node's private window (logged in), join this PC to the node's Wi-Fi **MeshCore-OTA**, and mcIRC shows which node answered before it sends the firmware. Afterwards put the PC back on your own Wi-Fi, log in to the node, check `clock` and `ver`. Not offered for companions (they have no `start ota`).
 
 ### Community firmware
-The **Observer firmware** comes from agessaman/MeshCore (observer-firmware branch), pinned to one reviewed version - like addons from other people's GitHub repos.
+The **Observer firmware** comes from agessaman/MeshCore (observer-firmware branch), pinned to one reviewed version - like addons from other people's GitHub repos. Out of the box that firmware reports to an analyzer as soon as it has Wi-Fi; **mcIRC builds it with every analyzer switched off**. After flashing, pick yours on its console: `get mqtt.presets` lists them, then e.g. `set mqtt1.preset <name>`, `set mqtt.iata <your airport code>`, `set wifi.ssid ...`, `set wifi.pwd ...`, `reboot`.
 
 **Boards with the chip's own USB port (Heltec V4 and other ESP32-S3 boards):** the flasher can't switch them to flash mode by itself. **Hold PRG (BOOT), tap RST, let go of PRG** - the board shows up on a new USB port; choose it and press Build and flash again. If it doesn't restart after flashing, **tap RST**. The tool tells you when.
 

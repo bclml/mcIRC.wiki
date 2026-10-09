@@ -20,7 +20,7 @@ Extra nodes connect and disconnect together with the main node (**File > Connect
 **Options > Node: radio / behaviour / status** and the **[MeshCore tools](MeshCore-Tools)** have a **Node:** list at the top: choose the main node or any connected extra node, then read, write, reboot, sync its clock, manage its channels, back it up, and so on.
 
 ## Bots and addons
-Bots and addons work on the **main node** by default. To use one on other nodes, double-click it in **Tools > Addons** and tick them under **Use on these nodes**.
+Bots and addons work on the **main node** by default. To use one on other nodes, double-click it in **Tools > Addons** and tick them under **Use on these nodes**. Every setting can also be different per node: the settings window has a tab for each node (see [Addons](Addons)).
 
 ## Map: Heard by
 The map's **Heard by** box has one checkbox per node, with its frequency and connection (e.g. `main - <frequency> MHz, USB`, `attic - <frequency> MHz, Wi-Fi`). Untick a node to hide what only it has heard; clicking a marker shows which of your nodes heard it. See [Map and Node Memory](Map-and-Node-Memory).
