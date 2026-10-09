@@ -16,7 +16,7 @@ A closed channel comes back automatically when someone speaks in it, or from **V
 
 ## Joining and leaving channels
 - **`/join #name`** adds the channel to your node if it isn't there yet and opens it. Without a key it is a **hashtag channel**: its key comes from its name, so everyone who joins `#name` shares it. For a private channel add its key: `/join #name <32-character key>`.
-- **`/part`** (in the channel) or **`/part #name`** removes it from your node and closes its window. A hashtag channel can be joined again any time; a private channel's key is gone unless you saved it (MeshCore tools > Channels > Copy key). Public can't be removed.
+- **`/part`** (in the channel) or **`/part #name`** removes it from your node and closes its window. A hashtag channel can be joined again any time; a private channel's key is gone unless you saved it (MeshCore tools > Channels > Copy key). Public can't be removed. (The window list shows it as **#Public** like the other channels; on the node it is MeshCore's built-in *Public* channel - a real `#public` would be a different hashtag channel.)
 - In an extra node's windows (`#test [915]`) they work on that node.
 
 ## The status bar
