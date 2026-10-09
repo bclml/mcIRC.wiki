@@ -5,7 +5,8 @@ mcIRC itself is chat. Everything else is an **addon**. A new setup installs and 
 - **Browse online catalog** - addons reviewed and *tested* by the maintainers. Pick one, press Install.
 - **Install from file / folder** - an addon you downloaded or are developing.
 - **Update** - installs newer versions of your addons from the catalog. **Help > Check for updates** does this too, together with mcIRC itself.
-- Switch them on and off in the same window. **Double-click an addon** (or Settings...) to open its settings in their own window, including **Use on these nodes** when you connect [more than one node](Multiple-Nodes) (default: the main node).
+- Switch them on and off in the same window. **Double-click an addon** (or Settings...) to open its settings in their own window, including **Use on these nodes** when you connect [more than one node](Multiple-Nodes) (default: the main node), and for every bot **Send answers by private message instead of in the channel**.
+- An addon with several menu entries gets its own submenu in the Addons menu (**Addons > MeshCore tools > Node clock...**).
 
 ## In the catalog
 - **MeshCore tools** - node clock, channels, backup & restore, firmware check / update, **Wi-Fi firmware builder**, path tools, packet monitor, radio health, coverage map. See [MeshCore Tools](MeshCore-Tools).
@@ -16,6 +17,9 @@ mcIRC itself is chat. Everything else is an **addon**. A new setup installs and 
 - **Auto reply** - keyword rules: choose the words, the channels they are heard on, the reply text and the channels the reply goes to, with a per-person cooldown.
 - **Dolphins** - **fun actions** in the right-click menu on any name (**Fun**): slap with a large trout, a pod of dolphins, water balloon, anvil, penguins, a fresh battery and more - [your own list](Addons#fun-actions); `/dolphins`, `/slap`, `/fun`. Also a picture behind the channel list (on with the addon): a pod of dolphins, or your own picture - see [Themes](Themes-Sounds-and-Mentions#channel-list-picture). It replaces the retired **Slap** addon.
 - **Modern look** - flat, modern window chrome in the colours of your skin or theme.
+- **Mesh bot** - the meshcore-bot commands the other bots don't have: `ping`, `hello`, `path` (the repeaters your message came through), `prefix A1` / `prefix free`, `multitest` (the paths your message took), `stats` (the mesh in 24 h), `sports`, `version`, and a greeter that welcomes each newcomer once (off by default; anyone already in mcIRC's node memory counts as known).
+- **Map uploader** - puts the repeaters, room servers and sensors your node hears on map.meshcore.io. Each upload is signed by your node itself; its private key never leaves the radio. People's companions are never uploaded.
+- **Packet upload** - sends the packets your node hears to community packet analyzers (MeshCore.ca, CascadiaMesh, LetsMesh and 14 more) so they can map coverage and routes. Set your 3-letter area code (e.g. YVR) and tick the servers; you log in with a token your node signs. Needs `pip install paho-mqtt`.
 - **BC traffic bot** - DriveBC, BC Ferries, BC Transit, TransLink, weather, earthquake and tsunami alerts. **Broadcasting to the mesh is OFF by default**: switch it on in the addon's settings (*Broadcast alerts to the mesh*, with a switch per alert type). With it off, the addon still keeps the map's *DriveBC incidents* and *Earthquakes* layers up to date. Needs `pip install requests gtfs-realtime-bindings`. If several stations in range broadcast, leave it off or untick what you don't need so identical messages don't pile onto the mesh.
 
 Bots are **off until you switch them on**, wait a few seconds before answering (so the answer doesn't collide with repeaters still repeating the question) and never transmit on their own otherwise.
@@ -35,5 +39,8 @@ The **Slap** addon is retired: its trout is one of the fun actions. If you still
 that you can remove it.
 
 An addon runs Python code with full access to your PC - install only addons you trust. The catalog lists only reviewed ones.
+
+## Addons from other GitHub repos
+The catalog can list addons kept in their authors' own GitHub repos, and addons that build on other projects follow them. mcIRC installs **exactly the version the maintainers reviewed**. When the author publishes something newer, *Browse online catalog* shows "... upstream (waiting for review)" and nobody gets it until it has been reviewed - then *Check for updates* brings it to everyone. Map uploader, Packet upload and Mesh bot follow recrof/map.meshcore.io-uploader, agessaman/meshcore-packet-capture and agessaman/meshcore-bot this way.
 
 Want to make one? See [Writing an Addon](Writing-an-Addon).

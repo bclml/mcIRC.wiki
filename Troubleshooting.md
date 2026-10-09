@@ -9,6 +9,9 @@ The node is busy or the wrong firmware is on it. It must be **Companion** firmwa
 **RADIO NOT RESPONDING (red warning in the status bar)**
 Three commands in a row got no answer. **Update to 2.0 or newer first**: older versions held the button of ESP32 boards like the Heltec V3 down through the USB lines, which hibernated the node or opened its rescue console. If it still happens, press the board's reset button or replug it. While it is silent, messages you type are marked **NOT SENT**, and BC traffic bot alerts are kept for up to 30 minutes and sent when it answers. **Options > Connect > Restart a silent radio automatically** (on by default; pulses the USB reset line after about 2 minutes; only CP210x / CH340 / FTDI boards such as the Heltec V3; at most every 10 minutes and 6 times per session), or **Tools > Reset radio via USB...** once on request. Native-USB boards (ESP32-S3, nRF52, RP2040) are never reset this way - use their reset button. A node stuck in **CLI rescue mode** is rebooted out of it automatically; **Tools > CLI rescue console...** opens that console on purpose.
 
+**"Connected" but nothing I send arrives / the status bar says LOW or "not heard"**
+The node answers mcIRC over USB or Wi-Fi but its radio isn't getting messages out - most often a flat battery. Charge it or plug it in. The status bar shows each node's battery and turns red when it's low or when your messages stop being repeated.
+
 **Only my own messages show, nothing comes in**
 Update to **2.0.2** or newer and restart mcIRC. Before that, one error (for example closing Options while it was still reading the node) could stop incoming messages, status lines and tool results until a restart, and when several messages arrived at once only the last one showed.
 

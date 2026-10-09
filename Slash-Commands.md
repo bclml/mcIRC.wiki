@@ -20,7 +20,8 @@ Type `/` in the input line and the matching commands pop up **above** the input 
 | `/disconnect` |  | Disconnect from your node |
 | `/freq` | `<MHz>` | Change YOUR node's radio frequency (it reboots) *(asks first)* |
 | `/clear` |  | Clear this window |
-| `/join` | `<#channel>` | Switch to a channel window |
+| `/join` | `<#channel> [key]` | Join a channel - added to your node if it isn't there yet (a hashtag channel; with a 32-character key: a private one) |
+| `/part` | `[#channel]` | Leave a channel - removed from your node, its window closed |
 | `/query` | `<name>` | Open a private window with a node |
 | `/msg` | `<name> <text>` | Send a direct message |
 | `/close` |  | Close this window |
