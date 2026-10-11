@@ -20,3 +20,5 @@
 **Help**
 - [Troubleshooting](Troubleshooting)
 - [FAQ](FAQ)
+- [Report a bug](https://github.com/bclml/mcIRC/issues/new/choose)
+- [Questions & ideas (Discussions)](https://github.com/bclml/mcIRC/discussions)

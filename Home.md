@@ -23,5 +23,7 @@ An **mIRC-style chat client for [MeshCore](https://meshcore.co.uk/) LoRa mesh no
 
 ## Links
 - Code and releases: https://github.com/bclml/mcIRC
-- Report a bug / suggest an idea / submit an addon: https://github.com/bclml/mcIRC/issues/new/choose
+- **Something broken? Report a bug** (Help > Report a bug... in mcIRC) - bugs are fixed from reports, not from Discussions: https://github.com/bclml/mcIRC/issues/new/choose
+- Suggest an idea / submit an addon: same page
+- Questions, ideas to talk over, show your setup: https://github.com/bclml/mcIRC/discussions
 - Contributing: https://github.com/bclml/mcIRC/blob/master/CONTRIBUTING.md
