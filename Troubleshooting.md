@@ -58,3 +58,6 @@ The repeaters are read from the radio packets mcIRC hears while it listens betwe
 
 **Bluetooth: Windows says "That PIN didn't work"**
 A node with a screen and no fixed PIN makes up a new random PIN at every start and shows it on the screen - 123456 only works on nodes without a screen or with that PIN set. Wake the screen (press the node's button) and type the number shown, or set a fixed PIN in the node's settings, restart it, remove the node in Windows' Bluetooth settings and pair again. See [Connecting Your Radio](Connecting-Your-Radio#the-bluetooth-pin).
+
+**Traffic, transit and weather is broadcasting, but nothing goes out**
+Status says *No channel is chosen for ... alerts*: on a new install every box on its **Channels** tab is blank, and blank means that kind isn't sent. Type the channel(s) your group uses there. If Status says *the node has no free channel slot* although your node has room, update mcIRC: older versions couldn't find a free slot and didn't add the channel.
