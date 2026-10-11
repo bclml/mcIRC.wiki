@@ -54,4 +54,7 @@ Install Tk for Python (see [Getting Started](Getting-Started)).
 **Still stuck?** Open a [Bug report](https://github.com/bclml/mcIRC/issues/new?template=bug_report.yml) with your version (Help > About) and the relevant Status window lines - remove anything private first.
 
 **The Mesh bot answers `path` with "which repeaters isn't known"**
-The repeaters are read from the radio packets mcIRC hears while it listens between polls. Over **Bluetooth** mcIRC can't listen - connect by USB or Wi-Fi. Check **Options > Listen for adverts between polls** is ticked. Even when listening, mcIRC lets go of the radio whenever it sends or polls, so now and then a packet is missed: ask again.
+The repeaters are read from the radio packets mcIRC hears while it listens between polls (USB, Wi-Fi and Bluetooth). Check **Options > Node memory > Listen between polls** is ticked, and update mcIRC (older versions couldn't listen over Bluetooth). Now and then a packet is missed - for example while mcIRC reconnects - so ask again.
+
+**Bluetooth: Windows says "That PIN didn't work"**
+A node with a screen and no fixed PIN makes up a new random PIN at every start and shows it on the screen - 123456 only works on nodes without a screen or with that PIN set. Wake the screen (press the node's button) and type the number shown, or set a fixed PIN in the node's settings, restart it, remove the node in Windows' Bluetooth settings and pair again. See [Connecting Your Radio](Connecting-Your-Radio#the-bluetooth-pin).
