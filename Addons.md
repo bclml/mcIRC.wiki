@@ -3,6 +3,7 @@
 mcIRC itself is chat. Everything else is an **addon**. A new setup installs and switches on **[MeshCore tools](MeshCore-Tools)**; everything else you choose. Open **Tools > Addons**:
 
 - **Browse online catalog** - addons reviewed and *tested* by the maintainers. Pick one, press Install.
+  <img src="https://raw.githubusercontent.com/bclml/mcIRC/master/docs/images/addons-catalog.png" width="480" alt="addons-catalog">
 - **Install from file / folder** - an addon you downloaded or are developing.
 - **Update** - installs newer versions of your addons from the catalog. **Help > Check for updates** does this too, together with mcIRC itself.
 - Switch them on and off in the same window. **Double-click an addon** (or Settings...) to open its settings in their own window, including **Use on these nodes** when you connect [more than one node](Multiple-Nodes) (default: the main node), and for every bot **Send answers by private message instead of in the channel**.

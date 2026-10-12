@@ -9,6 +9,8 @@
 ## Themes
 **Options > Display > Colour theme**: Classic mIRC, Night, Terminal, Ocean, Paper. Applied live.
 
+<img src="https://raw.githubusercontent.com/bclml/mcIRC/master/docs/images/options-display.png" width="420" alt="Options > Display"> <img src="https://raw.githubusercontent.com/bclml/mcIRC/master/docs/images/theme-night.png" width="480" alt="The Night theme">
+
 ## Channel list picture
 The **Dolphins** addon puts a picture behind the channel list, with each channel name in a box so it stays readable. It is on as soon as the addon is on and shows a pod of dolphins drawn by mcIRC. To change it, double-click **Dolphins** in **Tools > Addons**:
 
@@ -23,3 +25,5 @@ It follows your colour theme and skin. It needs **Pillow** (a free picture libra
 **Options > Sounds**: pick a sound for private messages, @mentions, highlight words and channel messages, with a Test button for each. Sounds only play when you are **not** looking at that window, with a short pause between sounds so a busy mesh doesn't beep non-stop. You can use a custom `.wav` file.
 
 If your Windows sound scheme is "No Sounds", the Windows system sounds are silent - mcIRC plays a distinct beep instead.
+
+<img src="https://raw.githubusercontent.com/bclml/mcIRC/master/docs/images/options-sounds.png" width="480" alt="options-sounds">

@@ -3,6 +3,9 @@
 ## One device, one window
 A direct message only carries the first 12 characters of the sender's public key. mcIRC matches windows **by key**, so `3ddcdf84` and "Alice's Node" can never be two windows. A key-only window renames itself as soon as the real name is known (from the node memory, or by asking your radio), and if both somehow exist they are merged, history and logs included.
 
+<img src="https://raw.githubusercontent.com/bclml/mcIRC/master/docs/images/direct-messages.png" width="560" alt="direct-messages">
+
+
 ## Open a private window
 Double-click a name or node, `/query <name>`, `/msg <name> <text>`, or right-click a node in the node list.
 

@@ -16,6 +16,14 @@ Most tools have a **Node:** list at the top: the main node, or any connected nod
 | **Radio health...** | Graphs of battery, airtime, noise floor and errors (also saved to `logs/radio_health.csv`). |
 | **Coverage...** | Repeaters heard directly, by signal strength, also as map layers. |
 
+### The tools, one by one
+| | |
+|---|---|
+| **Node clock** <img src="https://raw.githubusercontent.com/bclml/mcIRC/master/docs/images/tool-clock.png" width="360" alt="tool-clock"> | **Channels** <img src="https://raw.githubusercontent.com/bclml/mcIRC/master/docs/images/tool-channels.png" width="360" alt="tool-channels"> |
+| **Backup and restore** <img src="https://raw.githubusercontent.com/bclml/mcIRC/master/docs/images/tool-backup.png" width="360" alt="tool-backup"> | **Firmware** <img src="https://raw.githubusercontent.com/bclml/mcIRC/master/docs/images/tool-firmware.png" width="360" alt="tool-firmware"> |
+| **Path tools** <img src="https://raw.githubusercontent.com/bclml/mcIRC/master/docs/images/tool-paths.png" width="360" alt="tool-paths"> | **Packet monitor** <img src="https://raw.githubusercontent.com/bclml/mcIRC/master/docs/images/tool-packet-monitor.png" width="360" alt="tool-packet-monitor"> |
+| **Radio health** <img src="https://raw.githubusercontent.com/bclml/mcIRC/master/docs/images/tool-radio-health.png" width="360" alt="tool-radio-health"> | **Coverage** <img src="https://raw.githubusercontent.com/bclml/mcIRC/master/docs/images/tool-coverage.png" width="360" alt="tool-coverage"> |
+
 ## Firmware builder
 Builds MeshCore from source with PlatformIO and flashes it - for the setups MeshCore publishes no ready-made files for (Wi-Fi, or more than one connection), and for every other firmware type: repeaters, room servers, sensors, observers, bridges.
 
@@ -27,6 +35,12 @@ Builds MeshCore from source with PlatformIO and flashes it - for the setups Mesh
 6. With Wi-Fi ticked, type your **Wi-Fi name and password** - a **2.4 GHz** network (ESP32 boards can't use 5 GHz). A guest Wi-Fi is usually kept apart from your PC, so mcIRC could not reach the board there.
 7. Choose the **USB port**, optionally the **radio** (MHz / BW / SF / CR - or pick a **Preset**, see below) and a **label** for mcIRC. **Erase the board first** is recommended when it runs other firmware (its settings are reset).
 8. **Build and flash.** The first build downloads PlatformIO's tools and takes 10-15 minutes; later builds are faster.
+
+<img src="https://raw.githubusercontent.com/bclml/mcIRC/master/docs/images/firmware-builder.png" width="640" alt="Firmware builder: a companion with Wi-Fi">
+
+A repeater (or room server, sensor, ...) needs no connections or Wi-Fi details - only the board, port and radio:
+
+<img src="https://raw.githubusercontent.com/bclml/mcIRC/master/docs/images/firmware-builder-repeater.png" width="640" alt="Firmware builder: a repeater">
 
 **The Wi-Fi page** (companions with Wi-Fi): click the node's button until its screen shows **Wi-Fi ON** with its address (or *joining Wi-Fi...*); **press and hold** switches Wi-Fi off, and again to switch it back on. Switched off, it stays off until you switch it on or the node restarts. Handy to save power, or to keep a node on Bluetooth only for a while.
 

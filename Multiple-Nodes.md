@@ -11,6 +11,8 @@
 
 Extra nodes connect and disconnect together with the main node (**File > Connect / Disconnect**).
 
+<img src="https://raw.githubusercontent.com/bclml/mcIRC/master/docs/images/options-more-nodes.png" width="480" alt="options-more-nodes">
+
 ## Windows
 - Each extra node gets its **own Status window** and **its own channel windows**, named with its label: `Status [915]`, `Public [915]`, `#weather [915]`, grouped under **Node 915** in the window tree. What you type in them goes out on that node only.
 - **Private chats stay on the top bar**, whatever node they come from. mcIRC remembers which node each person is on, and your replies go back through that node.

@@ -2,6 +2,7 @@
 
 - **Window tree (left)** holds only **Status** and your **Channels**. Unread channels turn red.
 - **Switchbar (top)** has a small square button for every private window - people, repeaters (blue) and room servers (purple). A button turns **red** when it has unread messages. Drag the grip to dock the bar at the top, bottom or either side, or let it float.
+  <img src="https://raw.githubusercontent.com/bclml/mcIRC/master/docs/images/switchbar-docked.png" width="560" alt="The switchbar docked on the left">
 - **Nick list (right)** shows who has spoken in the channel. Double-click a name to open a private window.
 - **Input line** - type text and Enter to send. A counter shows the message length limit; keep messages short, the mesh is a small shared radio channel.
 - **Status window** shows connection events and command output.

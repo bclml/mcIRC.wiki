@@ -2,6 +2,9 @@
 
 Type `/` in the input line and the matching commands pop up **above** the input line, filtered as you type. Up/Down move through the list, Tab completes, Esc closes.
 
+<img src="https://raw.githubusercontent.com/bclml/mcIRC/master/docs/images/commands.png" width="560" alt="commands">
+
+
 **Where a command goes**
 - In a **repeater or room-server window**: the *Repeater commands* below are sent to that device.
 - **Anywhere else**: the *Your node* commands run on your own node through meshcli.

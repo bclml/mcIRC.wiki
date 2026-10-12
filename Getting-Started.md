@@ -26,8 +26,15 @@ python mcIRC.py --demo
 Demo mode uses made-up nodes and messages and never transmits.
 
 ## Connect your node
-1. **Options > Connect > Scan for devices...**, pick your node, OK.
-2. **File > Connect**.
+1. Open **Options > Connect** and choose how your node is connected: **USB**, **Bluetooth** or **WiFi**.
+
+   <img src="https://raw.githubusercontent.com/bclml/mcIRC/master/docs/images/connect-usb.png" width="480" alt="connect-usb">
+2. Press **Scan for devices...**: mcIRC lists the nodes it finds on USB and Bluetooth. Pick yours and press OK; the Connect page is filled in for you.
+
+   <img src="https://raw.githubusercontent.com/bclml/mcIRC/master/docs/images/device-scan.png" width="480" alt="device-scan">
+3. Press **OK**, then **File > Connect** (or the green button on the toolbar).
+
+Details for each connection, the Bluetooth PIN and your node's settings: [Connecting Your Radio](Connecting-Your-Radio).
 
 Only **one program can use the radio at a time**: close other MeshCore apps and the console bot (`Run_Agent.bat`) first. mcIRC itself only runs one copy.
 
