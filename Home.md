@@ -2,7 +2,7 @@
 
 # mcIRC
 
-An **mIRC-style chat client for [MeshCore](https://meshcore.co.uk/) LoRa mesh nodes** on Windows (Linux and macOS: experimental preview). Channels and direct messages in the classic treebar / switchbar / nick-list layout, **several nodes on different frequencies in one chat box**, a map, full control of your nodes' settings, per-window log files, and **addons** for everything else.
+An **mIRC-style chat client for [MeshCore](https://meshcore.co.uk/) LoRa mesh nodes** on Windows, Linux and macOS. Channels and direct messages in the classic treebar / switchbar / nick-list layout, **several nodes on different frequencies in one chat box**, a map, full control of your nodes' settings, per-window log files, and **addons** for everything else.
 
 ![mcIRC](https://raw.githubusercontent.com/bclml/mcIRC/master/docs/images/chat.png)
 
