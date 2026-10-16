@@ -11,6 +11,11 @@
 
 <img src="https://raw.githubusercontent.com/bclml/mcIRC/master/docs/images/options-display.png" width="420" alt="Options > Display"> <img src="https://raw.githubusercontent.com/bclml/mcIRC/master/docs/images/theme-night.png" width="480" alt="The Night theme">
 
+## Emoji
+Emoji in messages - the forecast pictures, 🚨 alerts, faces - are shown as small pictures in the chat windows (mcIRC 2026.10.15-3), in Windows' emoji and symbol fonts at the chat's text size. They are **black and white**: Python's window toolkit (Tk 8.6) can't draw colour emoji; phones on the mesh still see them in colour. On an older Tk (before 8.6.10) they are left out, as before. What is sent and logged never changes.
+
+<img src="images/emoji.png" width="760" alt="Emoji in a channel window">
+
 ## Channel list picture
 The **Dolphins** addon puts a picture behind the channel list, with each channel name in a box so it stays readable. It is on as soon as the addon is on and shows a pod of dolphins drawn by mcIRC. To change it, double-click **Dolphins** in **Tools > Addons**:
 
