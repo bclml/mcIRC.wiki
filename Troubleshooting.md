@@ -15,7 +15,7 @@ The node answers mcIRC over USB or Wi-Fi but its radio isn't getting messages ou
 **Only my own messages show, nothing comes in**
 Update to **2.0.2** or newer and restart mcIRC. Before that, one error (for example closing Options while it was still reading the node) could stop incoming messages, status lines and tool results until a restart, and when several messages arrived at once only the last one showed.
 
-**An alerts bot (Traffic, transit and weather) sent all its alerts again after a restart**
+**The console alerts bot (`Run_Agent.bat`) sent all its alerts again after a restart**
 Update to **2.0.8** or newer. The bot remembers what it already announced by reading its log, `emergency_agent.log`; every 5 MB that log starts a new file, and older versions only read the newest one - so a restart soon after that re-sent every active alert. Now the older files are read too.
 
 **Firmware builder: "could not open port" / stuck at "Connecting..." while flashing**
@@ -59,5 +59,5 @@ The repeaters are read from the radio packets mcIRC hears while it listens betwe
 **Bluetooth: Windows says "That PIN didn't work"**
 A node with a screen and no fixed PIN makes up a new random PIN at every start and shows it on the screen - 123456 only works on nodes without a screen or with that PIN set. Wake the screen (press the node's button) and type the number shown, or set a fixed PIN in the node's settings, restart it, remove the node in Windows' Bluetooth settings and pair again. See [Connecting Your Radio](Connecting-Your-Radio#the-bluetooth-pin).
 
-**Traffic, transit and weather is broadcasting, but nothing goes out**
-Status says *No channel is chosen for ... alerts*: on a new install every box on its **Channels** tab is blank, and blank means that kind isn't sent. Type the channel(s) your group uses there. If Status says *the node has no free channel slot* although your node has room, update mcIRC: older versions couldn't find a free slot and didn't add the channel.
+**Area alerts is on, but nothing goes out**
+Tick **Broadcast to the mesh** (off by default): without it alerts only show in the *Area alerts* window. The first check after starting or adding areas only shows what is already in force - only new alerts are sent. If Status says *the node has no free channel slot*, make room in **MeshCore tools > Channels** (each kind's channel is added to the node for you). Traffic, transit and weather is now part of Area alerts: its settings moved there when you updated.
