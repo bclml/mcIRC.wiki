@@ -1,6 +1,8 @@
 # Updating
 
-**Help > Check for updates** downloads the newest version from GitHub and installs it - **and your addons**: newer addons are updated together with mcIRC, or on their own when only they are newer (they run the new version at once, no restart). mcIRC also checks quietly once a day and says so in the Status window, for the app and for addons.
+**Help > Check for updates** downloads the newest version from GitHub and installs it - **and your addons**: newer addons are updated together with mcIRC, or on their own when only they are newer (they run the new version at once, no restart). mcIRC also checks quietly once a day and says so in the Status window, for the app and for addons - and a big red **UPDATE** square flashes at the start of the toolbar (mcIRC 2026.10.23-3). Click it to install; it stays after a restart until the update is installed.
+
+<img src="https://raw.githubusercontent.com/bclml/mcIRC/master/docs/images/update-button.png" width="640" alt="The UPDATE square">
 
 - Your **settings, installed addons, logs and node memory are never touched**.
 - Files that get replaced are backed up to `backup/` first.
