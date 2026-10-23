@@ -62,5 +62,8 @@ A node with a screen and no fixed PIN makes up a new random PIN at every start a
 **Area alerts is on, but nothing goes out**
 Tick **Broadcast to the mesh** (off by default): without it alerts only show in the *Area alerts* window. The first check after starting or adding areas only shows what is already in force - only new alerts are sent. If Status says *the node has no free channel slot*, make room in **MeshCore tools > Channels** (each kind's channel is added to the node for you). Traffic, transit and weather is now part of Area alerts: its settings moved there when you updated.
 
+**Status says "Your settings file couldn't be read" / "couldn't be opened"**
+mcIRC started with default settings, and your own settings are safe (mcIRC 2026.10.23-4). *Couldn't be read*: the file was damaged (for example by a power cut while saving with an older version); it was kept as `gui_settings.json.broken-<date-time>` next to `mcIRC.py`. Settings you change now are saved in a new file. *Couldn't be opened*: something held the file at startup (cloud sync such as OneDrive, or antivirus); mcIRC won't save over it this session - close what holds it and restart mcIRC, and everything is back. Since this version settings are saved whole or not at all, so an interrupted save can't damage the file.
+
 **The map shows "Access blocked" / 403 tiles instead of streets**
 OpenStreetMap refused the map library's generic name. Update mcIRC (2026.10.23 or later: Help > Check for updates) and restart it - tiles are then fetched under mcIRC's own name and kept on your PC.
