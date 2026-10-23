@@ -15,6 +15,7 @@ Between message polls mcIRC keeps a small listener connected to your node (**USB
 - **Signals my radio hears**: the routes of packets heard in the last 10 minutes, with a dot travelling along the newest
 - Extra layers added by addons (for example incidents, earthquakes, MeshCore tools' coverage)
 - Real OpenStreetMap tiles need `pip install tkintermapview`; otherwise a plain plot is shown
+- Tiles are fetched the way OpenStreetMap's tile policy asks (under mcIRC's own name) and kept on your PC for 7 days in the `tile_cache` folder (mcIRC 2026.10.23). If OpenStreetMap refuses them, the map shows your nodes without streets, asks again after 10 minutes, and Status says why. Before 2026.10.23 the map could show **"Access blocked"** tiles: update mcIRC.
 - "Show on map" in a node's right-click menu centres the map on it
 
 <img src="https://raw.githubusercontent.com/bclml/mcIRC/master/docs/images/map.png" width="640" alt="Map"> <img src="https://raw.githubusercontent.com/bclml/mcIRC/master/docs/images/options-map.png" width="420" alt="Options > Map">
