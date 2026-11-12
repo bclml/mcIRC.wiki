@@ -32,3 +32,13 @@ It follows your colour theme and skin. It needs **Pillow** (a free picture libra
 If your Windows sound scheme is "No Sounds", the Windows system sounds are silent - mcIRC plays a distinct beep instead.
 
 <img src="https://raw.githubusercontent.com/bclml/mcIRC/master/docs/images/options-sounds.png" width="480" alt="options-sounds">
+
+## Language
+
+mcIRC comes with **language packs** for **French, Spanish, German and Portuguese** (mcIRC 2026.11.11-2). **Options > Display** has two choices:
+
+- **Language of mcIRC's windows** - menus, buttons, settings, message boxes. New windows change at once; restart mcIRC for the main window.
+- **Language bots answer in (over the mesh)** - the bots' fixed words (*Day / Night*, *light rain*, *wind*, *not reachable right now* ...). What comes from the internet - jokes, place names, alert texts - stays as it is, and what you type yourself is never translated. **English keeps a channel readable for everyone**, so think about who listens before changing it.
+
+Both are English by default. Text a pack doesn't have yet stays English. The packs are `lang/<code>.json` (plain text, no code) and were translated with care but by machine help: corrections are welcome as a GitHub issue or pull request - and so are new languages (copy `lang/fr.json`, rename it to your language code, translate the right-hand sides).
+
